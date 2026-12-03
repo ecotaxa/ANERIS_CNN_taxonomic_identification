@@ -11,3 +11,9 @@ Script/.ipynb_checkpoints/
 # Python
 __pycache__/
 *.pyc
+
+# Données et sorties volumineuses (non versionnées)
+Data/
+Outputs/
+prediction_aneris/
+prediction_anerissmartbay_237/
